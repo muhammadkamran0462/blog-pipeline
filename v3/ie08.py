@@ -17,7 +17,7 @@ A = {
  "kicker": "🇮🇪  Guide · Professional competence",
  "h1": "Professional Competence Scheme: Which One Do You Join?",
  "meta_title": "Which Professional Competence Scheme Should You Join?",
- "meta_desc": "Your scheme follows your practice, not your paperwork. How to pick one, the four credit categories, and what the Council asks for if you are sampled.",
+ "meta_desc": "Your professional competence scheme follows your practice, not your paperwork. How to pick one, the four credit categories, and what sampling asks.",
  "focus_kw": "professional competence scheme",
 
  "lede": "Nobody is assigned one. You choose, and the choice is supposed to follow the work you actually do rather than the specialty on your certificate. Doctors who pick by habit end up logging credits that do not describe their practice, which is the one thing a sampled declaration exposes.",

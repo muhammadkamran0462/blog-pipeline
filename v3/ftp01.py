@@ -18,7 +18,7 @@ A = {
  "kicker": "🏴󠁧󠁢󠁳󠁣󠁴󠁿  Scotland · SSSC",
  "h1": "Which SSSC Code of Practice Does Your Case Engage?",
  "meta_title": "Which SSSC Code of Practice Does Your Case Engage?",
- "meta_desc": "Six worker standards, five employer standards, and one date that decides which edition applies. How to find the standard your concern actually touches.",
+ "meta_desc": "Two SSSC codes of practice, eleven standards between them, and one date that decides which edition applies to the case in front of you.",
  "focus_kw": "sssc codes of practice",
 
  "lede": "Two codes, eleven standards between them, and a date in 2024 that decides which edition your case is read against. A letter that lands on your desk rarely names any of it, which is exactly why the first task is naming it yourself.",

@@ -17,7 +17,7 @@ A = {
  "kicker": "🇬🇧  Guide · CPD audit",
  "h1": "HCPC CPD Audit: Selected? What Counts as Evidence",
  "meta_title": "Selected for the HCPC CPD Audit? What Counts as Evidence",
- "meta_desc": "No hours to hit, four sections to write, and two word limits that catch people out. What the regulator asks for and what it accepts.",
+ "meta_desc": "No hours to hit, four sections to write, and two word limits that catch people out. What HCPC CPD evidence must show, and what the audit accepts.",
  "focus_kw": "hcpc cpd",
 
  "lede": "There is no number to reach. That is the first thing to understand, and the thing most people get wrong when the email lands. No hours, no points, no approved provider list. What there is instead is a profile, two word limits and a set of standards you have to show you met.",

@@ -17,7 +17,7 @@ A = {
  "kicker": "🇮🇪  Guide · Registration",
  "h1": "PSI Registration Lapsed? The Six-Month Rule and What Comes After",
  "meta_title": "PSI Registration Lapsed? The Six-Month Rule Explained",
- "meta_desc": "Six months from the fee due date decides whether you restore or start again. The tiers, the training weeks and the documents each one needs.",
+ "meta_desc": "Six months from the fee due date decides whether PSI registration restores or starts again. The tiers, the training weeks and the documents needed.",
  "focus_kw": "psi registration",
 
  "lede": "One date decides almost everything. It is not the date you were taken off the register. Miss it and restoration becomes re-registration, with the first-time process and the first-time fee. Most pharmacists who lose months to this never knew which clock was running.",

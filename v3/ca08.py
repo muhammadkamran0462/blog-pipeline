@@ -17,7 +17,7 @@ A = {
  "kicker": "🇨🇦  Ontario · CNO",
  "h1": "Nurse Practitioner in Ontario: What the Extended Class Requires",
  "meta_title": "Nurse Practitioner in Ontario: Extended Class Requirements",
- "meta_desc": "A separate exam, a three-year practice window and a specialty certificate that pins your scope. What registration in the Extended Class actually asks for.",
+ "meta_desc": "What a nurse practitioner in Ontario needs: a separate exam, a three-year practice window and a specialty certificate that pins your scope.",
  "focus_kw": "nurse practitioner ontario",
 
  "lede": "The title sits behind a different class of registration, a different exam and a certificate that names the population you may treat. None of that is obvious from the job advert, and every part of it has a clock attached.",

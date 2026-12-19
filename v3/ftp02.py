@@ -18,7 +18,7 @@ A = {
  "kicker": "🇬🇧  Great Britain · GPhC",
  "h1": "GPhC Revalidation Records: What Do You Submit at Renewal?",
  "meta_title": "GPhC Revalidation Records: What You Submit at Renewal",
- "meta_desc": "Six records every year, two of them planned, and a 2026 change to the reflective account. What the regulator asks for and how records get reviewed.",
+ "meta_desc": "GPhC revalidation means six records a year, two of them planned, plus a 2026 change to the reflective account. What you submit and how it is reviewed.",
  "focus_kw": "gphc revalidation",
 
  "lede": "Six records a year, submitted at renewal, and one of them changed on 1 January 2026. Most of the stress comes from leaving the hardest record until the week the renewal window opens.",

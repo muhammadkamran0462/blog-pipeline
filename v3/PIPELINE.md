@@ -318,3 +318,63 @@ with the file in the working directory (not /tmp), as the server instructions re
 - `FTP-01-sssc.html` (raw HTML, 25 KB) → refused, "contains what looks like a credential".
 
 So the gzip + base64 + `split -n 3` route stays the only way. Do not spend turns retrying it.
+
+## The pre-publish audit gate (added 19 Dec 2026)
+
+Nothing is published until `audit1.php` exits 0. It runs the build QA and the
+SEO/AEO/GEO audit together:
+
+    python3 mkmeta.py <module> <uk|ie|ca|ftp>     # writes <module>.meta.json from the module itself
+    php audit1.php <article>.html <module>.meta.json
+
+Exit 0 = no errors. Errors block publishing; warnings must be fixed or named in the run report.
+
+### Files
+- `hpg/hpg-qa.php` — build QA (unchanged): fields, one h1, stylesheet, word count, brand,
+  keyword 6-7x, meta lengths, on-domain links, course cards, JSON-LD, comma splices.
+- `hpg/hpg-audit.php` — the audit layer. SEO, AEO, GEO and house style.
+- `audit1.php` — runs both, prints one report, sets the exit code.
+- `mkmeta.py` — builds the meta json from the article module, so the two cannot disagree.
+
+### What the audit adds
+**SEO** — focus keyword in meta title, meta description, h1 (warn), slug and first 100 words;
+title/description lengths; heading hierarchy; h2 count; img alt text; internal link count;
+generic anchor text.
+**AEO** — lede and brief present and quotable; **at least 60% of H2s question-shaped**;
+4+ FAQ answers; visible FAQ count must equal the FAQPage schema count; no paragraph over
+90 words; a list or table present.
+**GEO** — sources block with 3+ specific external source links and at least one primary
+source (regulator, statute, government); absolute https; editorial block; a year in the text;
+Article schema has headline (<=110), datePublished, author, publisher; 8+ numbers in the text.
+**House style** — no self-reference phrases; bold LSI coverage in body prose; sentence-length spread.
+
+### Keyword matching is near-match, deliberately
+`hpg_kw_present()` compares normalised token sequences: connectors dropped, trailing "s"
+folded, one intervening word allowed. So "SSSC Code of Practice" satisfies
+`sssc codes of practice`, and "nurse practitioner in Ontario" satisfies
+`nurse practitioner ontario`. Exact-string matching forced ugly prose for no ranking gain.
+
+### Bugs this gate had on day one, and why the fixes matter
+Written and then run against the eight articles already published that day. Four of its own
+findings turned out to be measurement bugs, all now fixed — worth knowing, because each one
+would have sent a future run off to "fix" content that was fine:
+1. `strip_tags` glued adjacent blocks, producing 189-word pseudo-sentences and a bogus
+   "89% of sentences over 20 words". Fixed by closing every block with a full stop.
+2. Inline closes glued text runs into one word, so the kicker plus the h1 became
+   `gphcgphc` and destroyed the very token the keyword checks look for. Fixed by
+   separating every remaining tag boundary with a space.
+3. The bold-LSI rule counted the lede, comparison cells, sidebar, closing summary and CTA
+   band. Those are chrome; the house rule is about prose under H2/H3. Fixed by scoping.
+4. "3 distinct external source domains" pushed toward citing weaker secondary sources on a
+   single-regulator topic. Replaced with 3 specific source URLs plus one primary domain.
+
+Run the gate against a known-good article after any change to it. A gate you do not trust
+gets ignored, which is worse than having none.
+
+### Audit of the 19 Dec batch, and what was fixed
+All eight articles failed on **focus keyword missing from the meta description** — a
+systematic gap, none of the eight had it. `uk07` also lacked it in the meta title.
+Fixed on all eight by rewriting `meta_title`/`meta_desc` in the modules and pushing
+`rank_math_title` / `rank_math_description` with `wp eval-file`; no content re-publish
+was needed. Remaining warnings on that batch (4-6 body paragraphs with no bold, one
+paragraph over 90 words on four of them) are content polish, left as-is and recorded here.

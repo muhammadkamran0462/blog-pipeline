@@ -17,7 +17,7 @@ A = {
  "kicker": "🇨🇦  Ontario · CNO",
  "h1": "CNO Practice Standards: Which One Does Your Case Engage?",
  "meta_title": "CNO Practice Standards: Which One Is Your Case About?",
- "meta_desc": "Nine standards, not one rulebook, and two of them change on 1 March 2027. How to name the standard your concern actually engages.",
+ "meta_desc": "Nine CNO practice standards, not one rulebook, and two of them change on 1 March 2027. How to name the standard your concern actually engages.",
  "focus_kw": "cno practice standards",
 
  "lede": "A letter rarely names the standard. It describes what happened and leaves you to work out which expectation it touches, which matters because a response built on the wrong document reads as though you have not understood the concern at all.",

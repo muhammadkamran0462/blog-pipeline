@@ -16,8 +16,8 @@ A = {
  "crumbs": [("Home", "/"), ("Guides", "/guides/"), ("Revalidation with an open concern", "/guides/gmc-revalidation-with-an-open-concern/")],
  "kicker": "🇬🇧  Guide · Revalidation",
  "h1": "GMC Revalidation With an Open Concern: What Changes",
- "meta_title": "Revalidation With an Open GMC Concern: What Changes",
- "meta_desc": "An investigation does not switch your revalidation off. It changes the timing, and the GMC confirms that with you. What to keep doing meanwhile.",
+ "meta_title": "GMC Revalidation With an Open Concern: What Changes",
+ "meta_desc": "An open investigation does not switch GMC revalidation off. It changes the timing, and the regulator confirms the new date with you.",
  "focus_kw": "gmc revalidation",
 
  "lede": "Two processes are running at once and they do not speak the same language. One asks whether you are up to date. The other asks whether something went wrong. Most doctors assume the second cancels the first. It does not, though it almost always moves the dates.",
